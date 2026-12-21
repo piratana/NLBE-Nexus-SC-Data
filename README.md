@@ -36,3 +36,8 @@ const ships = await fetch(`${BASE_URL}/ships.json`).then((r) => r.json());
 const assets = await fetch(`${BASE_URL}/assets_curated/assets_index.json`).then((r) => r.json());
 
 console.log(`Geladen build: ${version.game_version} (${version.channel}) — ${ships.length} schepen`);
+
+#### Bronnen en Disclaimer
+Data-extractie en conversie mogelijk gemaakt door dolkensp/unp4k en octfx/ScDataDumper.
+Schema compatibel met StarCitizenWiki/scunpacked-data.
+Fan-project disclaimer: Dit is een onofficiële community-dataset voor NLBE Nexus Terminal en is niet gelieerd aan Cloud Imperium Games (CIG) of Roberts Space Industries (RSI). Star Citizen® en alle bijbehorende handelsmerken en assets zijn eigendom van Cloud Imperium Rights LLC.
