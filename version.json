@@ -3,6 +3,8 @@
   "schema": "StarCitizenWiki/scunpacked-data",
   "channel": "LIVE",
   "game_version": "5.0.205.33738",
+  "game_version_name": "Alpha 5.0: New Horizons",
+  "patch_title": "New Horizons",
   "game_build": {
     "version": "5.0.205.33738",
     "branch": "sc-alpha-5.0.0",
@@ -13,7 +15,7 @@
     "manifest_file": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\build_manifest.id"
   },
   "dumper_command": "load:data",
-  "extracted_at_utc": "2026-12-21T23:07:11.492736+00:00",
+  "extracted_at_utc": "2026-12-21T23:49:34.984564+00:00",
   "data_p4k": {
     "path": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\Data.p4k",
     "size_bytes": 165449539584,
