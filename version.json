@@ -13,7 +13,7 @@
     "manifest_file": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\build_manifest.id"
   },
   "dumper_command": "load:data",
-  "extracted_at_utc": "2026-12-21T18:55:38.638738+00:00",
+  "extracted_at_utc": "2026-12-21T23:07:11.492736+00:00",
   "data_p4k": {
     "path": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\Data.p4k",
     "size_bytes": 165449539584,
@@ -23,6 +23,8 @@
     "ships": 343,
     "items": 23567,
     "contracts": 5559,
+    "blueprint_contracts": 839,
+    "wikelo_contracts": 94,
     "blueprints": 1721,
     "factions": 104,
     "ui_curated_assets": 2004
@@ -33,6 +35,9 @@
     "ship-items.json": true,
     "fps-items.json": true,
     "labels.json": true,
+    "global.ini": true,
+    "contracts_blueprints.json": true,
+    "contracts_wikelo.json": true,
     "starmap.json": true,
     "trade_locations.json": true,
     "manufacturers.json": true,
