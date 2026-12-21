@@ -36,8 +36,34 @@ const ships = await fetch(`${BASE_URL}/ships.json`).then((r) => r.json());
 const assets = await fetch(`${BASE_URL}/assets_curated/assets_index.json`).then((r) => r.json());
 
 console.log(`Geladen build: ${version.game_version} (${version.channel}) — ${ships.length} schepen`);
+```
 
-#### Bronnen en Disclaimer
-Data-extractie en conversie mogelijk gemaakt door dolkensp/unp4k en octfx/ScDataDumper.
-Schema compatibel met StarCitizenWiki/scunpacked-data.
-Fan-project disclaimer: Dit is een onofficiële community-dataset voor NLBE Nexus Terminal en is niet gelieerd aan Cloud Imperium Games (CIG) of Roberts Space Industries (RSI). Star Citizen® en alle bijbehorende handelsmerken en assets zijn eigendom van Cloud Imperium Rights LLC.
+---
+
+## Map- en bestandsstructuur
+
+| Pad | Omschrijving |
+| :--- | :--- |
+| `version.json` | Actieve Star Citizen gamebuild (uit `build_manifest.id`), kanaal (`LIVE`/`PTU`/`EPTU`), extractiedatum en bestandstellingen. |
+| `ships.json` & `ships/*.json` | Scheepsspecificaties, afmetingen, massa, SCM/max snelheden, SCU-vrachtcapaciteit en hardpoints. |
+| `items.json`, `ship-items.json`, `fps-items.json`, `items/*.json` | Scheepscomponenten (shields, quantum drives, coolers, wapens), FPS-wapens, pantser en paints. |
+| `labels.json` | Lokalisatiemap (`global.ini`) van interne game-tokens naar leesbare namen en omschrijvingen. |
+| `manufacturers.json` | Officiële in-game fabrikanten en fabrikantcodes. |
+| `starmap.json`, `trade_locations.json`, `starmap_positions.json` | Planeten, manen, stations, jump points en coördinaten. |
+| `resources/` | Handelsgoederen (`commodities.json`), mining-ertsen, salvage (`resources.json`) en spawnlocaties (`locations.json`). |
+| `contracts/` & `factions/` | Missieketens, contractgeneratoren, bounties en reputatie-facties. |
+| `blueprints.json` & `blueprints/` | Crafting-recepten en benodigde materialen. |
+| `assets_curated/` | Gefilterde, ontdubbelde 256×256 transparante `.webp`/`.png` UI-iconen en merklogo's (ingedeeld per categorie) + `assets_index.json`. |
+
+---
+
+## Bronnen & Disclaimer
+
+- Data-extractie en conversie mogelijk gemaakt door [`dolkensp/unp4k`](https://github.com/dolkensp/unp4k) en [`octfx/ScDataDumper`](https://github.com/octfx/ScDataDumper).
+- Schema compatibel met [`StarCitizenWiki/scunpacked-data`](https://github.com/StarCitizenWiki/scunpacked-data).
+
+### Star Citizen Fan-Project Disclaimer
+
+Dit is een onofficiële Star Citizen community-dataset voor **NLBE Nexus Terminal**, gemaakt zonder commerciële doeleinden en niet gelieerd aan of goedgekeurd door de Cloud Imperium-bedrijvengroep. Alle inhoud, merknamen, logo's en game-assets zijn eigendom van Cloud Imperium Rights LLC en Cloud Imperium Rights Ltd.
+
+> *This is an unofficial Star Citizen fansite / community data repository, not affiliated with the Cloud Imperium group of companies. All content on this repository not authored by its host or users are property of their respective owners. Star Citizen®, Roberts Space Industries® and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC.*
