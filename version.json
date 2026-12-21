@@ -1,0 +1,45 @@
+{
+  "source": "NLBE Nexus Terminal — Data.p4k Extractor",
+  "schema": "StarCitizenWiki/scunpacked-data",
+  "channel": "LIVE",
+  "game_version": "5.0.205.33738",
+  "game_build": {
+    "version": "5.0.205.33738",
+    "branch": "sc-alpha-5.0.0",
+    "build_id": "d3a8a3b1-7ae2-45b7-a0e7-771fe5ae2de2",
+    "build_date": "Fri Dec 18 2026",
+    "build_time": "05:20:24 PM CST",
+    "changelist": "13468618",
+    "manifest_file": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\build_manifest.id"
+  },
+  "dumper_command": "load:data",
+  "extracted_at_utc": "2026-12-21T18:55:38.638738+00:00",
+  "data_p4k": {
+    "path": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\Data.p4k",
+    "size_bytes": 165449539584,
+    "modified_utc": "2026-12-19T08:57:43.636989+00:00"
+  },
+  "counts": {
+    "ships": 343,
+    "items": 23567,
+    "contracts": 5559,
+    "blueprints": 1721,
+    "factions": 104,
+    "ui_curated_assets": 2004
+  },
+  "manifests": {
+    "ships.json": true,
+    "items.json": true,
+    "ship-items.json": true,
+    "fps-items.json": true,
+    "labels.json": true,
+    "starmap.json": true,
+    "trade_locations.json": true,
+    "manufacturers.json": true,
+    "blueprints.json": true,
+    "resources/commodities.json": true,
+    "resources/resources.json": true,
+    "resources/locations.json": true,
+    "assets_curated/assets_index.json": true
+  }
+}

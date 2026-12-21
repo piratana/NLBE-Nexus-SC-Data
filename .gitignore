@@ -1,0 +1,5 @@
+# Tijdelijke en rauwe extractiemappen niet pushen
+assets_dds/
+_ui_svg_staging/
+*.tmp
+Thumbs.db
