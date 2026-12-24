@@ -2,24 +2,24 @@
   "source": "NLBE Nexus Terminal — Data.p4k Extractor",
   "schema": "StarCitizenWiki/scunpacked-data",
   "channel": "LIVE",
-  "game_version": "5.0.205.33738",
+  "game_version": "5.0.205.51942",
   "game_version_name": "Alpha 5.0: New Horizons",
   "patch_title": "New Horizons",
   "game_build": {
-    "version": "5.0.205.33738",
+    "version": "5.0.205.51942",
     "branch": "sc-alpha-5.0.0",
-    "build_id": "d3a8a3b1-7ae2-45b7-a0e7-771fe5ae2de2",
-    "build_date": "Fri Dec 18 2026",
-    "build_time": "05:20:24 PM CST",
-    "changelist": "13468618",
+    "build_id": "90fb2cbd-25f7-4a7b-8054-42bcc0c073d6",
+    "build_date": "Tue Dec 22 2026",
+    "build_time": "05:59:31 PM CST",
+    "changelist": "13486822",
     "manifest_file": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\build_manifest.id"
   },
   "dumper_command": "load:data",
-  "extracted_at_utc": "2026-12-21T23:49:34.984564+00:00",
+  "extracted_at_utc": "2026-12-24T19:41:32.183944+00:00",
   "data_p4k": {
     "path": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\Data.p4k",
-    "size_bytes": 165449539584,
-    "modified_utc": "2026-12-19T08:57:43.636989+00:00"
+    "size_bytes": 168454434816,
+    "modified_utc": "2026-12-23T23:58:54.785321+00:00"
   },
   "counts": {
     "ships": 343,
